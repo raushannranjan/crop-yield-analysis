@@ -23,3 +23,15 @@ To analyze how environmental factors such as rainfall, temperature, and pesticid
 
 ## Conclusion
 Crop productivity is influenced by multiple environmental variables rather than a single dominant factor.
+
+
+## Visualizations
+
+### Rainfall vs Yield
+![Rainfall vs Yield](rainfall_vs_yield.png)
+
+### Temperature vs Yield
+![Temperature vs Yield](temperature_vs_yield.png)
+
+### Correlation Heatmap
+![Correlation](correlation_heatmap.png)
